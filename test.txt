@@ -1,0 +1,2 @@
+app name is: python-app-1
+env is: dev
